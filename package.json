@@ -1,0 +1,9 @@
+{
+  "name": "mechanicsfindr",
+  "version": "1.0.0",
+  "description": "MechanicsFindr - Find trusted local garages and mobile mechanics across England",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && cd dist && npx serve -p 3000"
+  }
+}
