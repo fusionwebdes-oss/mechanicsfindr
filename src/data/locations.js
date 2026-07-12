@@ -5,7 +5,7 @@ const regions = [
       {
         name: "Cheshire",
         slug: "cheshire",
-        towns: ["Accrington", "Altrincham", "Bebington", "Birkenhead", "Blackburn", "Blackpool", "Bolton", "Bromborough", "Bury", "Chester", "Chorley", "Clitheroe", "Congleton", "Crewe", "Ellesmere Port", "Farnworth", "Frodsham", "Horwich", "Hyde", "Knutsford", "Leigh", "Leyland", "Liverpool", "Lytham St Annes", "Macclesfield", "Maghull", "Manchester", "Middleton", "Middlewich", "Morecambe", "Nantwich", "Neston", "Northwich", "Oldham", "Ormskirk", "Preston", "Radcliffe", "Rochdale", "Romiley", "Rossendale", "Royton", "Runcorn", "Sale", "Salford", "Sandbach", "Skelmersdale", "Southport", "Stalybridge", "Stockport", "Stretford", "Swinton", "Timperley", "Urmston", "Walkden", "Wallasey", "Warrington", "Westhoughton", "Widnes", "Wigan", "Wilmslow", "Winsford", "Wythenshawe", "Alsager", "Ashton-under-Lyne", "Bacup", "Cheadle", "Cheadle Hulme", "Crosby", "Darwen", "Droylsden", "Eccles", "Formby", "Great Harwood", "Heywood", "Kirkby", "Lymm", "Nelson", "Newton-le-Willows", "Padiham", "Poulton-le-Fylde", "Prescot", "Rawtenstall", "Sutton Coldfield", "Thornton-Cleveleys", "West Kirby"]
+        towns: ["Accrington", "Altrincham", "Bebington", "Birkenhead", "Blackburn", "Blackpool", "Bolton", "Bury", "Chester", "Chorley", "Clitheroe", "Congleton", "Crewe", "Ellesmere Port", "Farnworth", "Horwich", "Hyde", "Knutsford", "Leigh", "Leyland", "Liverpool", "Lytham St Annes", "Macclesfield", "Maghull", "Manchester", "Middleton", "Middlewich", "Morecambe", "Nantwich", "Neston", "Northwich", "Oldham", "Ormskirk", "Preston", "Radcliffe", "Rochdale", "Romiley", "Rossendale", "Royton", "Runcorn", "Sale", "Salford", "Skelmersdale", "Southport", "Stalybridge", "Stockport", "Stretford", "Swinton", "Urmston", "Walkden", "Wallasey", "Warrington", "Westhoughton", "Widnes", "Wigan", "Wilmslow", "Wythenshawe", "Ashton-under-Lyne", "Bacup", "Cheadle", "Cheadle Hulme", "Crosby", "Darwen", "Droylsden", "Eccles", "Formby", "Great Harwood", "Heywood", "Kirkby", "Lymm", "Nelson", "Newton-le-Willows", "Padiham", "Poulton-le-Fylde", "Prescot", "Rawtenstall", "Thornton-Cleveleys"]
       },
       {
         name: "Cumbria",
@@ -15,17 +15,17 @@ const regions = [
       {
         name: "Greater Manchester",
         slug: "greater-manchester",
-        towns: ["Manchester", "Salford", "Bolton", "Bury", "Oldham", "Rochdale", "Stockport", "Wigan", "Ashton-under-Lyne", "Cheadle", "Cheadle Hulme", "Droylsden", "Eccles", "Heywood", "Hyde", "Kirkby", "Leigh", "Middleton", "Mossley", "Newton-le-Willows", "Radcliffe", "Ramsbottom", "Romiley", "Royton", "Sale", "Salford", "Stalybridge", "Stretford", "Swinton", "Urmston", "Walkden", "Westhoughton", "Wythenshawe"]
+        towns: ["Manchester", "Salford", "Bolton", "Bury", "Oldham", "Rochdale", "Stockport", "Wigan", "Ashton-under-Lyne", "Cheadle", "Cheadle Hulme", "Droylsden", "Eccles", "Heywood", "Hyde", "Kirkby", "Leigh", "Middleton", "Mossley", "Newton-le-Willows", "Radcliffe", "Ramsbottom", "Romiley", "Royton", "Sale", "Stalybridge", "Stretford", "Swinton", "Urmston", "Walkden", "Westhoughton", "Wythenshawe"]
       },
       {
         name: "Lancashire",
         slug: "lancashire",
-        towns: ["Lancaster", "Blackpool", "Preston", "Burnley", "Blackburn", "Accrington", "Colne", "Nelson", "Chorley", "Leyland", "Bacup", "Clitheroe", "Darwen", "Farnworth", "Great Harwood", "Lytham St Annes", "Nelson", "Ormskirk", "Padiham", "Poulton-le-Fylde", "Rawtenstall", "Rossendale"]
+        towns: ["Lancaster", "Blackpool", "Preston", "Burnley", "Blackburn", "Accrington", "Colne", "Nelson", "Chorley", "Leyland", "Bacup", "Clitheroe", "Darwen", "Farnworth", "Great Harwood", "Lytham St Annes", "Ormskirk", "Padiham", "Poulton-le-Fylde", "Rawtenstall", "Rossendale"]
       },
       {
         name: "Merseyside",
         slug: "merseyside",
-        towns: ["Liverpool", "St Helens", "Southport", "Wallasey", "Birkenhead", "Bebington", "Bromborough", "Crosby", "Formby", "Hoylake", "Maghull", "Neston", "New Ferry", "Prescot", "Wallasey", "West Kirby", "Bebington"]
+        towns: ["Liverpool", "St Helens", "Southport", "Wallasey", "Birkenhead", "Bebington", "Crosby", "Formby", "Hoylake", "Maghull", "Neston", "Prescot", "West Kirby"]
       }
     ]
   },
@@ -35,7 +35,7 @@ const regions = [
       {
         name: "County Durham",
         slug: "county-durham",
-        towns: ["Durham", "Darlington", "Hartlepool", "Stockton-on-Tees", "Bishop Auckland", "Chester-le-Street", "Consett", "Newton Aycliffe", "Barnard Castle", "Peterlee", "Billingham", "Spennymoor", "Stanley", "Seaham", "Crook", "Bishop Auckland"]
+        towns: ["Durham", "Darlington", "Hartlepool", "Stockton-on-Tees", "Bishop Auckland", "Chester-le-Street", "Consett", "Newton Aycliffe", "Barnard Castle", "Peterlee", "Billingham", "Spennymoor", "Stanley", "Seaham", "Crook"]
       },
       {
         name: "Northumberland",
@@ -85,7 +85,7 @@ const regions = [
       {
         name: "Leicestershire",
         slug: "leicestershire",
-        towns: ["Leicester", "Loughborough", "Hinckley", "Melton Mowbray", "Coalville", "Market Harborough", "Lutterworth", "Shepshed", "Ashby-de-la-Zouch", "Oadby", "Wigston", "Syston", "Wigston"]
+        towns: ["Leicester", "Loughborough", "Hinckley", "Melton Mowbray", "Coalville", "Market Harborough", "Lutterworth", "Shepshed", "Ashby-de-la-Zouch", "Oadby", "Wigston", "Syston"]
       },
       {
         name: "Lincolnshire",
@@ -165,7 +165,7 @@ const regions = [
       {
         name: "Hertfordshire",
         slug: "hertfordshire",
-        towns: ["St Albans", "Watford", "Stevenage", "Hemel Hempstead", "Hertford", "Hatfield", "Bishop's Stortford", "Hoddesdon", "Ware", "Berkhamsted", "Borehamwood", "Broxbourne", "Cheshunt", "Chorleywood", "Hertford", "Loughton", "Potters Bar", "Rickmansworth", "Tring", "Waltham Cross", "Welwyn Garden City", "Hertford", "Hemel Hempstead"]
+        towns: ["St Albans", "Watford", "Stevenage", "Hemel Hempstead", "Hertford", "Hatfield", "Bishop's Stortford", "Hoddesdon", "Ware", "Berkhamsted", "Borehamwood", "Broxbourne", "Cheshunt", "Chorleywood", "Loughton", "Potters Bar", "Rickmansworth", "Tring", "Waltham Cross", "Welwyn Garden City"]
       },
       {
         name: "Norfolk",
@@ -185,7 +185,7 @@ const regions = [
       {
         name: "Berkshire",
         slug: "berkshire",
-        towns: ["Reading", "Slough", "Windsor", "Maidenhead", "Bracknell", "Newbury", "Wokingham", "Woodley", "Crowthorne", "Sandhurst", "Ascot", "Henley-on-Thames", "Newbury", "Twyford", "Wallingford", "Wantage"]
+        towns: ["Reading", "Slough", "Windsor", "Maidenhead", "Bracknell", "Newbury", "Wokingham", "Woodley", "Crowthorne", "Sandhurst", "Ascot", "Henley-on-Thames", "Twyford", "Wallingford", "Wantage"]
       },
       {
         name: "Buckinghamshire",
@@ -200,7 +200,7 @@ const regions = [
       {
         name: "Hampshire",
         slug: "hampshire",
-        towns: ["Southampton", "Portsmouth", "Basingstoke", "Winchester", "Fareham", "Havant", "Eastleigh", "Andover", "Farnborough", "Aldershot", "Alton", "Bordon", "Fareham", "Fordingbridge", "Gosport", "Lymington", "New Milton", "Newport", "Petersfield", "Ringwood", "Romsey", "Tadley", "Waterlooville", "Yateley"]
+        towns: ["Southampton", "Portsmouth", "Basingstoke", "Winchester", "Fareham", "Havant", "Eastleigh", "Andover", "Farnborough", "Aldershot", "Alton", "Bordon", "Fordingbridge", "Gosport", "Lymington", "New Milton", "Newport", "Petersfield", "Ringwood", "Romsey", "Tadley", "Waterlooville", "Yateley"]
       },
       {
         name: "Kent",
@@ -210,12 +210,12 @@ const regions = [
       {
         name: "Oxfordshire",
         slug: "oxfordshire",
-        towns: ["Oxford", "Banbury", "Bicester", "Witney", "Abingdon", "Henley-on-Thames", "Thame", "Chipping Norton", "Woodstock", "Didcot", "Burford", "Carterton", "Chipping Norton", "Kidlington", "Wallingford"]
+        towns: ["Oxford", "Banbury", "Bicester", "Witney", "Abingdon", "Henley-on-Thames", "Thame", "Chipping Norton", "Woodstock", "Didcot", "Burford", "Carterton", "Kidlington", "Wallingford"]
       },
       {
         name: "Surrey",
         slug: "surrey",
-        towns: ["Guildford", "Woking", "Epsom", "Redhill", "Banstead", "Leatherhead", "Dorking", "Farnham", "Addlestone", "Camberley", "Caterham", "Crawley", "Egham", "Esher", "Godalming", "Horley", "Leatherhead", "Oxted", "Reigate", "Staines-upon-Thames", "Sunbury-on-Thames", "Walton-on-Thames", "Weybridge"]
+        towns: ["Guildford", "Woking", "Epsom", "Redhill", "Banstead", "Leatherhead", "Dorking", "Farnham", "Addlestone", "Camberley", "Caterham", "Crawley", "Egham", "Esher", "Godalming", "Horley", "Oxted", "Reigate", "Staines-upon-Thames", "Sunbury-on-Thames", "Walton-on-Thames", "Weybridge"]
       },
       {
         name: "West Sussex",
@@ -240,12 +240,12 @@ const regions = [
       {
         name: "Cornwall",
         slug: "cornwall",
-        towns: ["Truro", "Newquay", "Penzance", "St Austell", "Bodmin", "Falmouth", "Camborne", "Redruth", "St Ives", "Bude", "Fowey", "Hayle", "Helston", "Launceston", "Liskeard", "Lostwithiel", "Newlyn", "Padstow", "Penryn", "Saltash", "Torpoint", "Wadebridge"]
+        towns: ["Truro", "Newquay", "Penzance", "St Austell", "Bodmin", "Falmouth", "Camborne", "Redruth", "St Ives", "Bude", "Fowey", "Hayle", "Helston", "Launceston", "Liskeard", "Lostwithiel", "Padstow", "Penryn", "Saltash", "Wadebridge"]
       },
       {
         name: "Devon",
         slug: "devon",
-        towns: ["Exeter", "Plymouth", "Torquay", "Barnstaple", "Newton Abbot", "Paignton", "Brixham", "Exmouth", "Tiverton", "Dawlish", "Bideford", "Crediton", "Honiton", "Ilfracombe", "Ivybridge", "Kingsbridge", "Okehampton", "Salcombe", "Sidmouth", "Teignmouth", "Tavistock", "Totnes"]
+        towns: ["Exeter", "Plymouth", "Torquay", "Barnstaple", "Newton Abbot", "Paignton", "Brixham", "Exmouth", "Tiverton", "Dawlish", "Bideford", "Crediton", "Honiton", "Ilfracombe", "Ivybridge", "Kingsbridge", "Okehampton", "Sidmouth", "Teignmouth", "Tavistock", "Totnes"]
       },
       {
         name: "Dorset",
@@ -260,12 +260,12 @@ const regions = [
       {
         name: "Somerset",
         slug: "somerset",
-        towns: ["Bath", "Taunton", "Yeovil", "Weston-super-Mare", "Bridgwater", "Frome", "Glastonbury", "Wells", "Shepton Mallet", "Burnham-on-Sea", "Chard", "Crewkerne", "Highbridge", "Keynsham", "Midsomer Norton", "Minehead", "Radstock", "Street", "Wincanton", "Yeovil"]
+        towns: ["Bath", "Taunton", "Yeovil", "Weston-super-Mare", "Bridgwater", "Frome", "Glastonbury", "Wells", "Shepton Mallet", "Burnham-on-Sea", "Chard", "Crewkerne", "Highbridge", "Keynsham", "Midsomer Norton", "Minehead", "Radstock", "Street", "Wincanton"]
       },
       {
         name: "Wiltshire",
         slug: "wiltshire",
-        towns: ["Swindon", "Salisbury", "Trowbridge", "Chippenham", "Marlborough", "Warminster", "Devizes", "Melksham", "Calne", "Corsham", "Amesbury", "Bradford-on-Avon", "Cricklade", "Heytesbury", "Highworth", "Malmesbury", "Market Lavington", "Pewsey", "Royal Wootton Bassett", "Tidworth", "Westbury", "Wootton Bassett"]
+        towns: ["Swindon", "Salisbury", "Trowbridge", "Chippenham", "Marlborough", "Warminster", "Devizes", "Melksham", "Calne", "Corsham", "Amesbury", "Bradford-on-Avon", "Highworth", "Malmesbury", "Pewsey", "Royal Wootton Bassett", "Tidworth", "Westbury"]
       }
     ]
   },
